@@ -1,4 +1,4 @@
-package intermediate_programming;
+package other_randoms;
 import java.util.Scanner;
 
 public class gradeManagement {
